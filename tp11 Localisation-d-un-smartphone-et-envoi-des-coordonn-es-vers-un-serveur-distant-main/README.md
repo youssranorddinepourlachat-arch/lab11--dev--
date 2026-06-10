@@ -1,7 +1,7 @@
 # Localisation d'un smartphone avec Android, PHP et MySQL
 
 ## Présentation
-Analyste : Youssra Norddine
+Youssra Norddine
 
 Ce projet présente une application Android qui récupère la position géographique d'un smartphone et l'envoie à un serveur PHP distant. Le serveur traite la requête et stocke les informations dans une base de données MySQL.
 
